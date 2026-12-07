@@ -1,0 +1,49 @@
+{
+  "name": "gitpulse",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.21.3",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "start": "vite preview",
+    "deploy": "vinext-cloudflare deploy",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint app src",
+    "test": "vitest run",
+    "db:generate": "drizzle-kit generate",
+    "sync": "tsx src/ingest/sync.ts"
+  },
+  "dependencies": {
+    "@vinext/cloudflare": "latest",
+    "drizzle-orm": "^0.45.4",
+    "lucide-react": "^1.12.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-server-dom-webpack": "latest",
+    "vinext": "latest",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "beta",
+    "@cloudflare/workers-types": "^4.20261201.0",
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/postcss": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "latest",
+    "@vitejs/plugin-rsc": "latest",
+    "cf": "latest",
+    "drizzle-kit": "^0.31.10",
+    "eslint": "^10.0.2",
+    "tailwindcss": "latest",
+    "tsx": "^4.21.0",
+    "typescript": "latest",
+    "typescript-eslint": "^8.56.1",
+    "vite": "8.3.0",
+    "vitest": "^4.1.0",
+    "wrangler": "^4.171.0"
+  }
+}
