@@ -26,7 +26,10 @@ export default defineConfig({
     env: {
       ASSETS: bindings.assets(),
       IMAGES: bindings.images(),
-      DB: bindings.d1({ name: "gitpulse-db" }),
+      DB: bindings.d1({
+        id: "236f36ab-0d7a-4b09-8436-200bae9931d5",
+        name: "gitpulse-db",
+      }),
     },
   }),
 });
